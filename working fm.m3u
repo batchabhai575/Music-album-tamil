@@ -1,0 +1,397 @@
+#EXTM3U
+#EXTINF:-1 group-title="All India Radio Tamil",Raagam
+https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang04/air036_Auto.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Karaikal
+https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Puducherry
+https://radio.wavespb.com/live/6b93ba50696fddcd/6b93ba50696fddcd.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",FM Rainbow Puducherry
+https://radio.wavespb.com/live/0e2a3509c6d25e11/0e2a3509c6d25e11.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Tamil Nadu
+https://radio.wavespb.com/live/d533f2af4f49bd6f/d533f2af4f49bd6f.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",FM Gold Chennai
+https://radio.wavespb.com/live/84ad819b3f45dc08/84ad819b3f45dc08.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",FM Rainbow Chennai
+https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",VB Tamil Chennai
+https://radio.wavespb.com/live/f893db91dedcb4ab/f893db91dedcb4ab.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Coimbatore
+https://radio.wavespb.com/live/a6eec8ec7d6ee49d/a6eec8ec7d6ee49d.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",FM Rainbow Coimbatore
+https://radio.wavespb.com/live/3622d8d5aa1809b2/3622d8d5aa1809b2.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Dharmapuri
+https://radio.wavespb.com/live/36378083c1be092b/36378083c1be092b.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Kodaikanal
+https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Madurai
+https://radio.wavespb.com/live/5c28fdbb318c1f13/5c28fdbb318c1f13.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Madurai FM
+https://radio.wavespb.com/live/f910c4cf0415b953/f910c4cf0415b953.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",FM Nagercoil Kumari
+https://radio.wavespb.com/live/10c64309264eb009/10c64309264eb009.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Ooty
+https://radio.wavespb.com/live/e2ac3971fdada7d1/e2ac3971fdada7d1.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Tiruchirappalli
+https://radio.wavespb.com/live/bd8f073da8cde368/bd8f073da8cde368.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Tiruchirappalli FM
+https://radio.wavespb.com/live/340834aaac8e1081/340834aaac8e1081.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",Akashvani Tirunelveli
+https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8
+#EXTINF:-1 group-title="All India Radio Tamil",FM Rainbow Tirunelveli
+https://radio.wavespb.com/live/a8b9f00a52568fbd/a8b9f00a52568fbd.m3u8
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZT6Uh6lT5MORtAn1hchpzhFZlLJnzSNnhTpIL_Bli3yBRVbHgJYhseO4nv6CfwIaKmrZCPkFAwDzIlcLInL_fS31R05_4fTtJ9LG4ZhKlwD4P0NsOTxAXLQ-1itq-bYbPp5MjoT0fqT_de4K0GfRwz7ECeP5Vv2DAF-GN8KAGCfAV4ygZrqRRBwdCjVTU/s302/AR%20RADIO%20LOGO.png" group-title="Tamil FM",AR RADIO
+https://free.rcast.net/200660
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/90hd.jpg" group-title="Tamil FM",90s-tamil-melodies
+https://stream.zeno.fm/tqnws2eafwzuv.aac
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Kalai Fm-TAMIL
+https://stream.zenolive.com/2vghnwshsqzuv.aac
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/evergreen-tamil-radio.jpg" group-title="Tamil FM",evergreen-tamil-radio
+https://stream.zeno.fm/2fhh49f3zf8uv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/suntamilradio.jpg" group-title="Tamil FM",sun-tamil-radio
+https://stream.zeno.fm/yavek61461zuv.aac
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR40bvCXRsbm7s4PsgviovVSUdInoLIyvZpCQvUCLRnv0OuOAyBko_Cv4k&s=10" group-title="Tamil FM",Sooriyan Fm Sri Lanka
+https://radio.lotustechnologieslk.net:8006/
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/bigfm.jpg" group-title="Tamil FM",big-fm-tamil
+https://stream.zeno.fm/r2gn1pgm4qruv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png" group-title="Tamil FM",AIR KODAI FM
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio051/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/tamillatesthits.jpg" group-title="Tamil FM",tamil-latest-hits-radio
+https://stream.zeno.fm/dkxftg6k7tzuv
+#EXTINF:-1 tvg-logo="https://shakthifm.com/images/logo.webp" group-title="Tamil FM",Shakthi Fm
+https://mbc.thestreamtech.com:8086/stream
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgb6SQ3SwkBgpTzvgG26sWwo0dNi1LgJRDFo6LBuTqjpKP7Ow2EARBTVblwtCkTUVaJU0RaPgpq9My68oxICT4Erj8S9318ZIdjmUsXYzlQcxrSGMm6iE6D9s_orL_VMklRGXNm5W_fHFf1lL4U4yJm-DHGs15-VX5d_LSzKYDB-p8kPcKsDIA_HcJHu4E/s170/image%20(1).png" group-title="Tamil FM",VSVP Tech FM
+http://stream.zeno.fm/egprld1sdsvvv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png" group-title="Tamil FM",KS CHITRA
+https://stream-46.zeno.fm/aad4e51qz7zuv?zs=KFvl1-YuQkuqY2m7VeO4hQ
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwqztnsBno8KcNO7blVqWQwgYK0VMOoE2Nh5js4eh2vu2BBMkOs-D5fb5JQe_gCaSI5Tv0incU7YSEBg1nOleOwOquq8xJkJoxewYYcafwtOM_0ghnmc6EGWs1BfCLs42c2amLKlz79IBz9yevPZxAYfRYo_CIT4al4f0rDZrweo5dv4hGHvgIkfOXR78/s320/msv.png" group-title="Tamil FM",M S Viswanathan FM
+http://stream.zeno.fm/x7wc1xgllvsvv
+#EXTINF:-1 tvg-logo="https://www.wix.com/favicon.ico" group-title="Tamil FM",JN FM TAMIL CLASSIC
+http://stream.zeno.fm/qkdmq6d7kfhvv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/Tamil-Panpalai.jpg" group-title="Tamil FM",tamil-panpalai
+https://tamilpanpalai.radioca.st/ind
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/894tamilfm.jpg" group-title="Tamil FM",89-4-tamil-fm
+https://centova.aarenworld.com/proxy/894tamilfm/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/friendstamilfm.jpg" group-title="Tamil FM",friendstamilfm
+https://usa15.fastcast4u.com/proxy/tammus00?mp=/;
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",AURAL RADIO KERALA
+https://live.auralradiokerala.in/auralradio/mp3
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Live FM
+https://stream.aiir.com/dbv0rxpwp6ytv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/airtamil.jpg" group-title="Tamil FM",airtamil
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/OktOQTkFNJipclQKPmnG9fz81wdi6jYPm8oWpaovt0xDT9yBtkLJUL9UiL_Ux5xEaVE3OLDL64RZ6-Wr7kBSyw=s256" group-title="Tamil FM",Tamil Catholic Radio தமிழ் கத்தோலிக்க வானொலி
+https://listen.radioking.com/radio/224683/stream/268186
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/80slogo.jpg" group-title="Tamil FM",80s-tamil-hits
+https://stream.zeno.fm/48w230kx8vzuv.aac
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Radio Paramankurichi Tamil
+http://proxima.shoutca.st:8009/stream
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/vtfm.gif" group-title="Tamil FM",vagai-tamil-fm
+https://vtfm2020-vtfm.radioca.st/stream
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",AIR Madurai FM
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/cityfmtamil.jpg" group-title="Tamil FM",cityfmtamil
+https://stream.zeno.fm/r4znzpvskchvv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/britishindian.jpg" group-title="Tamil FM",britishindiantamilradio
+https://hello.citrus3.com:2020/stream/britishindiantamilradio
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/tubetamilfm.jpg" group-title="Tamil FM",tubetamilfm
+http://stream.zeno.fm/p5k41f436qzuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/tamil-amauthu-madurai.jpg" group-title="Tamil FM",tamil-amuthu-madurai-radio
+https://stream-156.zeno.fm/utmhndkgtp8uv?zs=J185Dl-ASQW-m1uTNJ2mUg
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/1200px-Logo_of_AIR.svg_.png" group-title="Tamil FM",AIR Tuticorin
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/masterlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/vividhbharathi.jpg" group-title="Tamil FM",vividhbharathitamil
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/trichy.jpg" group-title="Tamil FM",tamil-amuthu-trichy-radio
+https://stream.zeno.fm/feyrkb9htp8uv
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",sirpifm
+https://sirpifmhd-unicast2u.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/tamilamuthubhakthi.jpg" group-title="Tamil FM",tamil-amuthu-bakthi-radio
+https://stream.zeno.fm/bpc3ucypmm0uv
+#EXTINF:-1 tvg-logo="https://dt89je83l7epy.cloudfront.net/images/airkodaikanal.jpg" group-title="Tamil FM",Akashvani Kodaikanal
+https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisy6iNaFDoUKtQPQcO-YD2f5j92rd8AhtYaVdQnCinTKwmkir5ZVzgdVbCZ0ZkxLl3qgtP8kKsyw58m_wvis_b7AKEkojn2It2F1Ab081_VjKTWtMOYD-PIWQYPPNNcv7Vh3krrDTNIUeLBcpK4LgIEgGLIFGdFF4Atd6KxrDht18Zt7DAEfrHRPio0_Q/s320/71395ustamilfm.png" group-title="Tamil FM",Chillax FM
+http://stream.zeno.fm/ohhsihm2byluv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/thambifm.jpg" group-title="Tamil FM",thambifm
+https://stream.zeno.fm/r1m0u429e2zuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/isai-fm.jpg" group-title="Tamil FM",isai-fm
+https://stream.zeno.fm/7b78sdv2x1zuv
+#EXTINF:-1 tvg-logo="https://vanavilfm.com/wp-content/uploads/2020/10/vanavilfmlogo-Z-300x104.png" group-title="Tamil FM",Vanavilfm - Radio Maestro
+https://s7.yesstreaming.net:8092/stream
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/muthamilfm.jpg" group-title="Tamil FM",muthamil-fm-88-9-hd3
+https://ec4.yesstreaming.net:1990/stream
+#EXTINF:-1 tvg-logo="https://onlineradiohub.com/wp-content/uploads/2024/01/om-radio.jpg" group-title="Tamil FM",Om Radio Singapore
+https://playerservices.streamtheworld.com/api/livestream-redirect/OMRADIO_S01AAC_SC
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/ks-chitra.jpg" group-title="Tamil FM",ks-chitra-radio
+https://stream.zeno.fm/aad4e51qz7zuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/itamil.jpg" group-title="Tamil FM",eye-tamil-radio
+https://streams.radio.co/s937ac5492/listen
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Shaiva Lahari
+https://15113.live.streamtheworld.com/SP_R2925215_SC
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/tamilkaterumbufm.jpg" group-title="Tamil FM",tamilkaterumbufm
+https://tamilkaterumbufm-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/ajithfm.jpg" group-title="Tamil FM",ajithfm
+https://stream.zeno.fm/ntkhu40k17zuv
+#EXTINF:-1 tvg-logo="https://oye.radio/wp-content/uploads/2022/07/cropped-Oye-radio-logo-270x270.png" group-title="Tamil FM",Oye Radio
+https://stream.oye.radio/listen/oye_radio/radio.mp3
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/numtamilradio.jpg" group-title="Tamil FM",numtamilradio
+http://usa15.fastcast4u.com/proxy/tammus00?mp=/;
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/germantamilfm.jpg" group-title="Tamil FM",germantamilfm
+https://gtr-unicast2u.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/vasantha-ragam.jpg" group-title="Tamil FM",vasantha-ragam-fm
+https://stream.zeno.fm/xpbsngksa2zuv
+#EXTINF:-1 tvg-logo="https://dt89je83l7epy.cloudfront.net/images/RADIO_996461.jpg" group-title="Tamil FM",Akashvani Devikulam
+https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/anbufm.jpg" group-title="Tamil FM",anbu-fm
+https://stream.zeno.fm/c2p4f1np4bruv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/tamilrockyfm.jpg" group-title="Tamil FM",tamilrockyfm
+https://centova71.instainternet.com/proxy/tamilrockyfm?mp=/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/ibctamil.jpg" group-title="Tamil FM",ibctamil
+https://rbx2.hnux.com/http://10454.cloudrad.io:6176/;stream.mp3
+#EXTINF:-1 tvg-logo="https://media.licdn.com/dms/image/C4D0BAQEI7mldY8HjDQ/company-logo_200_200/0/1646142095845/papajohnspk_logo?e=2147483647&v=beta&t=RFodNsVeiGcT4jU520HdsgjnHcfRiyJMk0WoLbBQ4XY" group-title="Tamil FM",Papa John's Pizza Pakistan
+http://162.252.85.85:7086/
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/kovai.jpg" group-title="Tamil FM",tamil-amuthu-covai-radio
+https://stream.zeno.fm/dzxv07vktp8uv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/radiovaanam.jpg" group-title="Tamil FM",radio-vaanam
+https://fra-ranger01.dedicateware.com:8008/stream
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgG0-mkZWSz55cuZQNW2Mth-ZLvW3CpzFJzqExJNOgog&s=10" group-title="Tamil FM",aby_tamil_fm
+https://stream-179.surfernetwork.com/nam8d1h6gxquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuYW04ZDFoNmd4cXV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJuWWNjVVJsWFNLV0dIdmRrS1ZKQXpBIiwiaWF0IjoxNzg0NTMwOTk3LCJleHAiOjE3ODQ1MzEwNTd9.K7Ee7vExj1audPeIkkO4lbFBr7LXgNwoG4pkwD4d1kE
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/americantamilradio.jpg" group-title="Tamil FM",americantamilradio
+https://cp11.serverse.com/proxy/hgsmgluv?mp=/stream
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/mellisai.jpg" group-title="Tamil FM",tamil-amuthu-mellisai-radio
+https://stream.zeno.fm/bfh4ywts2f8uv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png" group-title="Tamil FM",AIT Tirunelveli FM
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/instrumental.jpg" group-title="Tamil FM",instrumental-music-radio
+https://azuracast.vibesounds.in:8030/radio.mp3
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/isaiyaruvifm.jpg" group-title="Tamil FM",isaiyaruvifm
+https://cp1.hostcrate.com/8910/stream
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/swisstamilradio.png" group-title="Tamil FM",swiss-tamil-radio
+https://usa19.fastcast4u.com/swiss
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/tamilcomedyradio.jpg" group-title="Tamil FM",tamilcomedyradio
+https://stream.zeno.fm/tmgktm50dzzuv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/lifefmkarur.jpg" group-title="Tamil FM",lifefmkarur
+https://stream.zeno.fm/k0qrmtts91zuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/tamilamuthunellai.jpg" group-title="Tamil FM",tamil-amuthu-nellai-radio
+https://stream.zeno.fm/gdkvpstgtp8uv
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Vanavilfm - ARR Radio
+https://s7.yesstreaming.net:8038/stream
+#EXTINF:-1 tvg-logo="https://images.zeno.fm/LBa3-iD_YzkYdb80YXX2ASA4odD3tfCzurKoYYcNj-o/rs:fill:288:288/q:75/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJRHd6NG05Z0FrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRHc5OFNXdEFnTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY2MTY3MTU2OTAwMA.webp" group-title="Tamil FM",Amma-Fm
+https://stream-176.surfernetwork.com/amp1qadecchvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhbXAxcWFkZWNjaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJfUHA1bE93NlNRMk55bTg2bG9uMHV3IiwiaWF0IjoxNzg0NTI2Mjg1LCJleHAiOjE3ODQ1MjYzNDV9.Ofe0vRsrMX41iMh9rZe_LNXFMu99ZReEIt6qaY8Pzjw
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/tamilaruvifm.jpg" group-title="Tamil FM",tamilaruvifm
+https://servidor18-4.brlogic.com:7740/live
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/vividhbharathi.jpg" group-title="Tamil FM",vividh-bharati-chennai
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio024/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/pudugaiisaifm.jpg" group-title="Tamil FM",pudugai-isai-fm
+https://pudhugaisaifm-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/sooryanfm.jpg" group-title="Tamil FM",sooriyanfm
+https://radio.lotustechnologieslk.net:8006/;stream.mp3
+#EXTINF:-1 tvg-logo="https://www.wix.com/favicon.ico" group-title="Tamil FM",JN FM TAMIL
+http://stream.zeno.fm/0wck59rarchvv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/kovilpatti.jpg" group-title="Tamil FM",tamil-amuthu-kovilpatti-radio
+https://stream.zeno.fm/4cmhxc3ktp8uv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/saharafm.jpg" group-title="Tamil FM",sahara-fm
+https://azuracast.vibesounds.in:8000/radio.mp3
+#EXTINF:-1 tvg-logo="https://www16.mediacorp.sg/melisten/radiostation-logos/oli-968.png" group-title="Tamil FM",OLI 968
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FM_PREM.aac
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Thandora FM
+https://stream-152.zeno.fm/7us8bucomafvv?zs=yRwr3HQaTluoJBVRZ_grUA
+#EXTINF:-1 tvg-logo="https://music.boomtamil.com/covers/boom_tamil_logo.jpg" group-title="Tamil FM",Boom Tamil
+https://streaming.boomtamil.com/Toronto
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/pollachifm.jpg" group-title="Tamil FM",pollachifm
+https://stream.zeno.fm/f29eh57d3qzuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/hdlogo.jpg" group-title="Tamil FM",tamil-2021-latest-hits
+https://stream.zeno.fm/dkxftg6k7tzuv.aac
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFFkPApjpWuNSD-Xwpi_S2W5j9wme-MznmNv4T8NacqQ&s=10" group-title="Tamil FM",Anurata_FM
+https://stream-175.surfernetwork.com/ozta21if4wiuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJvenRhMjFpZjR3aXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJyUkd6M0tLZFNyMlBZZGsyVnhnZjVnIiwiaWF0IjoxNzg0NTMwMTc0LCJleHAiOjE3ODQ1MzAyMzR9.Khjm_0DYMavj313kQ8M2rYQZDPcBu-rj5u9LKtSdsw8
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/mohan-radio.jpg" group-title="Tamil FM",mohanhits
+https://stream.zeno.fm/wkqvzsg1238uv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/vasanthamfm.jpg" group-title="Tamil FM",vasantham-fm
+https://cp12.serverse.com/proxy/vasanthamfm?mp=/stream
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/mellisaifm.jpg" group-title="Tamil FM",mellisai-fm
+https://stream.zeno.fm/e9hsbbbey4zuv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/kummalamradio.jpg" group-title="Tamil FM",kummalamradio
+https://kummalam.stream.laut.fm/kummalam
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/magizhchifm.jpg" group-title="Tamil FM",magizhchifm
+https://usa15.fastcast4u.com/proxy/magizhchifm?mp=/1
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/mukilfm.jpg" group-title="Tamil FM",mukil-fm
+https://stream.zeno.fm/9s8119m1rzzuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/sivakasi.jpg" group-title="Tamil FM",tamil-amuthu-sivakasi-radio
+https://stream.zeno.fm/nxggffwgtp8uv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/a9radio.jpg" group-title="Tamil FM",a9radionewhits
+https://a9newhits-a9media.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/njsunriseradio.jpg" group-title="Tamil FM",njsunriseradio
+https://njsunrise.out.airtime.pro/njsunrise_a
+#EXTINF:-1 tvg-logo="https://shaivam.org/images/shaivam-logo-2015.png" group-title="Tamil FM",Shiva Tattvam
+https://radio.shaivam.org/listen/shiva-tattvam/radio.mp3
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Theophony Tamil Christian Radio
+https://stream.theophony.com/listen/theophony_tamil_radio/radio.aac
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/arnicityfm.jpg" group-title="Tamil FM",arnicityfm
+https://usa9.fastcast4u.com/proxy/arnifm?mp=/1
+#EXTINF:-1 tvg-logo="https://www.radioindialive.com//uploads/radios/nagercoilkumarifm.png" group-title="Tamil FM",AIR Nagercoil
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio129/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/thentamilfm.jpg" group-title="Tamil FM",thentamilradio
+https://usa9.fastcast4u.com/proxy/thentamilfm?mp=/;
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/theleaderfm.jpg" group-title="Tamil FM",leaderfm
+https://stream.zeno.fm/wg4b845c2wzuv
+#EXTINF:-1 tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/10/sweety-fm.jpg" group-title="Tamil FM",Sweety FM
+https://centova71.instainternet.com/proxy/sweetyfm?mp=/stream2
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/eastcoastradio.jpg" group-title="Tamil FM",eastcoastradio
+https://ecrfm-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/ilctamil.jpg" group-title="Tamil FM",ilctamil
+https://stream.zeno.fm/vewxk5336qzuv
+#EXTINF:-1 tvg-logo="https://universalhealthradio.org/favicon.png" group-title="Tamil FM",Universal Health Radio (தமிழ்)
+https://radio.universalhealthradio.org/uhr-ta.mp3
+#EXTINF:-1 tvg-logo="https://shaivam.org/images/shaivam-logo-2015.png" group-title="Tamil FM",Thiruneriya Thamizhosai
+https://radio.shaivam.org/listen/thiruneriya-thamizhosai/radio.mp3
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/nanbanfm.jpg" group-title="Tamil FM",nanban-fm
+https://nanbanfm-unicast2u.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://www.google.com/imgres?q=aanmeega%20sudar%20fm&imgurl=https%3A%2F%2Fproxy.zeno.fm%2Fcontent%2Fstations%2Fagxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQ8c3ahAgMCxIOU3RhdGlvblByb2ZpbGUYgICQ8aiZnwgMogEEemVubw%2Fimage%2F%3Fu%3D1661709382000&imgrefurl=https%3A%2F%2Fzeno.fm%2Fradio%2Faanmeegasudar%2F&docid=bRQzw-00D1i9uM&tbnid=LiGtr8lbU8oYHM&vet=12ahUKEwiZjvH6z-CVAxVPd2wGHfTzGr0QnPAOegQIQhAA..i&w=1000&h=1000&hcb=2&itg=1&ved=2ahUKEwiZjvH6z-CVAxVPd2wGHfTzGr0QnPAOegQIQhAA" group-title="Tamil FM",Aanmeega_Sudar
+https://stream-289.surfernetwork.com/ymkr7th4f2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bWtyN3RoNGYyenV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJZNmNQQ3AteVJVbXRTSks2dVdlNXVBIiwiaWF0IjoxNzg0NTI4NzY1LCJleHAiOjE3ODQ1Mjg4MjV9.-PYWGdeUiHa1nlERt-tUNoOnxWj-FgqTK3i2Oi5sQ9s
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/thenaruvifm.jpg" group-title="Tamil FM",thenaruvifm
+https://thenaruvivaanoli.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://onlineradiohub.com/wp-content/uploads/2023/12/covai-fm.jpg" group-title="Tamil FM",Covai FM
+https://stream.zeno.fm/kzd2e3tx24zuv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/cheemaifm.jpg" group-title="Tamil FM",cheemaifm
+https://stream.zeno.fm/oogj1rc9cdctv
+#EXTINF:-1 tvg-logo="https://athavanradio.com/wp-content/uploads/2022/09/arlogo.png" group-title="Tamil FM",Athavan Radio
+http://s1.voscast.com:9038/
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Nsmm4hH/647f282eb86cd061b1eff63f.webp" group-title="Tamil FM",Plenty Valley FM - Mill Park  Melbourne - 88.6 FM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/3PVRAAC.aac
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/fmrainbowrirunelveli.jpg" group-title="Tamil FM",fm-rainbow-tirunelveli
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio062/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/slbctamil.jpg" group-title="Tamil FM",slbc-tamil-national-service
+https://stream.zeno.fm/xekhrn4zetzuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/mukil-fm-radio.jpg" group-title="Tamil FM",mukil-fm-radio
+https://stream.zeno.fm/phv06yfkwzzuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/Dharisanam-FM.jpg" group-title="Tamil FM",dharisanam-fm
+https://stream.zeno.fm/b741tfumhm8uv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/lankasrifm.jpg" group-title="Tamil FM",lankasrifm
+https://rbx2.hnux.com/http://5984.cloudrad.io:8032/;stream.mp3
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/yaazhisai.jpg" group-title="Tamil FM",yaazhisai-fm
+https://stream.zeno.fm/nxb2dpmmhm8uv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/air.jpg" group-title="Tamil FM",maduraifm
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio126/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://assets.ibcstack.com/web/bravo/rl/img/ico/apple-touch-icon-120x120.png" group-title="Tamil FM",Lankasri fm
+http://media2.lankasri.fm/;stream.mp3
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/isaiolifmnew.jpg" group-title="Tamil FM",isaiolifm
+https://centova71.instainternet.com/proxy/isaiolifmadmin?mp=/stream&1691245966241
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/friendstamilchatfm.jpg" group-title="Tamil FM",friendstamilchatfm
+https://usa3.fastcast4u.com/proxy/dhayanib?mp=/;
+#EXTINF:-1 tvg-logo="https://tamil.radio/brand/logo-320.png" group-title="Tamil FM",Tamil.radio
+https://stream.tamil.radio/live.mp3
+#EXTINF:-1 tvg-logo="https://akkini.fm/images/logo.png" group-title="Tamil FM",Akkini FI
+https://akkinifm-unicast2u.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/harrisjayaraj.jpg" group-title="Tamil FM",harrisjayarajradio
+https://stream.zeno.fm/0bhsthssutzuv
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",CIRV-HD3 88.9 "Thaalam FM"(Tamil Stream) Toronto  ON
+http://ec4.yesstreaming.net:1990/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/minnalfm.jpg" group-title="Tamil FM",minnalfm
+https://playerservices.streamtheworld.com/api/livestream-redirect/MINNAL_FMAAC.aac
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/mazhai-fm.jpg" group-title="Tamil FM",mazhai-fm
+https://stream.zeno.fm/yu4c9ms3h2zuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/TRTTamilOli_2.jpg" group-title="Tamil FM",trt-tamil-oli
+https://radio13.pro-fhi.net:19236/stream.mp3
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=XRadio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Tamil FM",XRadio
+https://azura.xradio.zone/listen/xradio/radio.mp3
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/nesaganam.jpg" group-title="Tamil FM",nesaganam
+https://usa9.fastcast4u.com/proxy/nesaganam?mp=/1
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/life-fm.jpg" group-title="Tamil FM",life-fm
+https://stream.zeno.fm/37tsftts91zuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/Tamil-Amuthu-Chennai-Radio.jpg" group-title="Tamil FM",tamil-amuthu-chennai-radio
+https://stream.zeno.fm/k9e5pmbktp8uv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/thendral-fm.jpg" group-title="Tamil FM",thendral-fm-radio
+https://stream.zeno.fm/xzt706p3h2zuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/yugamradio.jpg" group-title="Tamil FM",yugam-radio
+https://s6.yesstreaming.net:19012/stream
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/arumbufm.jpg" group-title="Tamil FM",arumbu-fm
+https://stream.zeno.fm/22db1xmde2zuv
+#EXTINF:-1 tvg-logo="http://www.meradio.sg/static/apple-touch-icon.png?v=2023" group-title="Tamil FM",Oli 968 Radio
+http://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FMAAC.aac
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/ullasam-fm.jpg" group-title="Tamil FM",ullasam-fm
+https://eu10.fastcast4u.com:6740/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/muthamilradio.jpg" group-title="Tamil FM",muthamilradio
+https://ec2.yesstreaming.net:2540/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/abinayamfm.jpg" group-title="Tamil FM",abinayamfm
+https://usa11.fastcast4u.com/proxy/ajaydk?mp=/;
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/chellamfm.jpg" group-title="Tamil FM",chellam-fm
+https://sugu.radioca.st/stream/;stream/1
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/vadivelucomedy.jpg" group-title="Tamil FM",vadivelucomedyradio
+https://stream.zeno.fm/02n962ezyp8uv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/imaifm.jpg" group-title="Tamil FM",imaifm
+https://centova71.instainternet.com/proxy/imaifmradio?mp=/stream
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/asalfm.jpg" group-title="Tamil FM",asal-fm
+https://stream.zeno.fm/pzgws1kc41zuv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/eaglefm.jpg" group-title="Tamil FM",eaglefm
+https://streaming.radio.co/sf833cd785/listen
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Vijay FM
+http://136.243.44.41:8513/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/radioparamankurichi.jpg" group-title="Tamil FM",radioparamankurichi
+https://vpmurugun.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/chillaxfm.jpg" group-title="Tamil FM",chillaxfm
+https://stream.zeno.fm/ohhsihm2byluv?
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/a9radio.jpg" group-title="Tamil FM",a9radiooldhits
+https://a9oldhits-a9media.radioca.st/stream
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/the-leader-fm.jpg" group-title="Tamil FM",the-leader-fm
+https://stream.zeno.fm/whwy245c2wzuv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/yugamradio.jpg" group-title="Tamil FM",yugamradio
+https://s6.yesstreaming.net:19012/stream;
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/thayagamradio.jpg" group-title="Tamil FM",thayagamradio
+https://s3.yesstreaming.net:17045/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/fmrainbowpuducherry.jpg" group-title="Tamil FM",fmrainbowpuducherry
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio098/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/olifmnew.jpg" group-title="Tamil FM",oli-fm
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FMAAC.aac
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/tamilamuthuradio.jpg" group-title="Tamil FM",tamil-amuthu-radio
+https://stream.zeno.fm/p88vvwd0gm0uv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/roobamfm.jpg" group-title="Tamil FM",roobam-fm
+https://s3.radio.co/sadfae7495/listen
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/fmrainbow-puducherry.jpg" group-title="Tamil FM",fm-rainbow-puducherry
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio098/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/nakshatraradio.jpg" group-title="Tamil FM",nakshatraradio
+https://playerservices.streamtheworld.com/api/livestream-redirect/NAKSHATRA_S01AAC_SC
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/radiojn.jpg" group-title="Tamil FM",radio-jn
+https://stream.zeno.fm/0wck59rarchvv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/ttrfm.jpg" group-title="Tamil FM",ttrfm
+https://radio.massstream.net/8010/stream
+#EXTINF:-1 tvg-logo="https://airdco.pc.cdn.bitgravity.com/images/RADIO_850420.jpg" group-title="Tamil FM",Air Karaikal
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio050/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/akaramradio.jpg" group-title="Tamil FM",akaramradio
+https://globalwebmusic.com/akaram.mp3
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/eastfm.jpg" group-title="Tamil FM",eastfm
+https://centova.radioservers.biz/proxy/eastfmc1/stream
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Geethavani FM
+http://149.56.234.138:8037/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/jeifm.jpg" group-title="Tamil FM",jeifm
+https://usa3.fastcast4u.com/proxy/jeifm?mp=/1
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/valipokan1.jpg" group-title="Tamil FM",valipokan-fm
+https://stream.zeno.fm/dcts7v7sef9uv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/pozhilfm.jpg" group-title="Tamil FM",pozhil-fm
+https://stream.zeno.fm/ssnf4ya44d0uv
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Masti+24x7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Tamil FM",Radio Masti 24x7
+https://d1xx1qndjrmnw2.cloudfront.net/radiosgmasti.m3u8
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Bisme+Islamic+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Tamil FM",Bisme Islamic Radio
+https://stream.rcs.revma.com/pcr8x50uty8uv
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Translation of the Quran in tamil
+https://serverkw.quran-uni.com:8008/;
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Nsmm4hH/647f282eb86cd061b1eff63f.webp" group-title="Tamil FM",Plenty Valley FM - Mill Park  Melbourne - 88.6 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/3PVR.mp3
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/512-X-512.jpg" group-title="Tamil FM",jehovahrapha-fm
+https://c22.radioboss.fm:8532/jehovahrapha
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Tamizen
+https://c34.radioboss.fm:18023/stream
+#EXTINF:-1 tvg-logo="" group-title="Tamil FM",Vallamaiyin Alaikal - Waves of Power
+http://radio.pixelinmedia.com/vallamai
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/thambifm.jpg" group-title="Tamil FM",thambi-fm
+https://stream.zeno.fm/zsmqq429e2zuv
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/timefm.jpg" group-title="Tamil FM",time-fm
+https://neramfm.com:8000/stream
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/mtrfm.jpg" group-title="Tamil FM",mtrfm
+https://radio.mediacp.eu/stream/mtr-fm/stream
+#EXTINF:-1 tvg-logo="https://liveradios.in/wp-content/uploads/Healer.jpg" group-title="Tamil FM",healer-radio
+https://c13.radioboss.fm:8552/healerradio
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Barakath+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Tamil FM",Barakath Radio
+https://stream.rcs.revma.com/cy0s94xf268uv
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/subikshafm.jpg" group-title="Tamil FM",subikshafm
+https://usa8.fastcast4u.com/proxy/subikshafm?mp=/1
+#EXTINF:-1 tvg-logo="https://radiosindia.com/images/inbathamiloli.jpg" group-title="Tamil FM",inbathamiloli
+https://usa7.fastcast4u.com/proxy/ozmediae?mp=/1
